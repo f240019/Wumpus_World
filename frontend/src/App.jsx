@@ -7,7 +7,7 @@ import GameOverlay from './components/GameOverlay';
 import InferenceLog from './components/InferenceLog';
 import SFX from './components/SoundEngine';
 
-const API = 'http://localhost:5000';
+const API = 'https://moeezabdul.pythonanywhere.com';
 
 export default function App() {
   const [rows, setRows] = useState(4);
